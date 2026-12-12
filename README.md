@@ -8,6 +8,10 @@ I contribute to open-source projects across machine learning, causal modeling, c
 - **pgmpy** — [Add an AdditiveNoiseModel simulator dataset (#3476)](https://github.com/pgmpy/pgmpy/pull/3476)
 - **Gemini CLI** — [Handle DECKPAM keypad Enter sequences (#26092)](https://github.com/google-gemini/gemini-cli/pull/26092)
 
+## GitHub metrics
+
+<p align="center"><img src="./github-metrics.svg" alt="GitHub metrics for Anas Khalid" width="480"></p>
+
 ## GitHub activity
 
 ![3D GitHub contribution calendar](./profile-3d-contrib/profile-night-green.svg)
