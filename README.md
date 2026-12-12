@@ -1,12 +1,32 @@
-# Hi, I'm Anas Khalid
+# Hi, I'm Anas Khalid 👋
 
-I contribute to open-source projects across machine learning, causal modeling, computer vision, and developer tools. I enjoy reproducing issues, writing focused tests, and working toward fixes that are straightforward to maintain.
+**Machine Learning Engineer | Open-Source Contributor | Quantum Computing Researcher**
 
-## Selected contributions
+I'm a final-year Computer Science undergraduate at Integral University, India, working at the intersection of machine learning, research engineering, and quantum computing.
 
-- **Hugging Face Transformers** — [Prevent duplicate output-capturing hooks in composite models (#51423)](https://github.com/huggingface/transformers/pull/51423)
-- **pgmpy** — [Add an AdditiveNoiseModel simulator dataset (#3476)](https://github.com/pgmpy/pgmpy/pull/3476)
-- **Gemini CLI** — [Handle DECKPAM keypad Enter sequences (#26092)](https://github.com/google-gemini/gemini-cli/pull/26092)
+My interests lie in building efficient, reproducible, and scalable ML systems, with a particular focus on model architectures, causal inference, benchmarking infrastructure, and hybrid quantum-classical algorithms.
+
+### Open-Source Contributions
+
+- **Hugging Face Transformers** — Model integration, computer vision architectures, and core framework improvements. 
+- **pgmpy** — Mentored contributor working on causal discovery benchmarking and statistical simulation infrastructure.
+- **Google Gemini CLI** — CLI functionality and framework improvements.
+- **PyTorch Forecasting / sktime** — Time-series forecasting and framework development.
+- **Qiskit** — Contributions to quantum computing infrastructure.
+
+### Research & Development
+
+- **Scanvidence** — Building an open-source, explainable medical imaging platform for brain tumour segmentation and analysis.
+- **Quantum Computing for Precision Agriculture** — Author of a Springer Nature book chapter : exploring hybrid quantum-classical approaches under NISQ constraints.
+- **Quantum Cybersecurity** — Investigating risk-aware quantum optimisation for network security.
+
+### Technical Interests
+
+Machine Learning · Deep Learning · LLM Infrastructure · Computer Vision · Causal Inference · Quantum Computing · ML Systems
+
+I believe in understanding systems from first principles, questioning assumptions, and translating research into reliable, reproducible software.
+
+**Building at the intersection of research and engineering.**
 
 ## GitHub metrics
 
