@@ -10,7 +10,7 @@ I contribute to open-source projects across machine learning, causal modeling, c
 
 ## GitHub activity
 
-![3D GitHub contribution calendar](./profile-3d-contrib/profile-green-animate.svg)
+![3D GitHub contribution calendar](./profile-3d-contrib/profile-night-green.svg)
 
 ## Find me
 
