@@ -9,6 +9,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-3d-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   generate:
     name: Generate contribution graph
@@ -28,5 +32,6 @@ jobs:
           git add profile-3d-contrib/
           if ! git diff --cached --quiet; then
             git commit -m "chore: update 3D contribution graph"
+            git pull --rebase origin "$GITHUB_REF_NAME"
             git push
           fi
